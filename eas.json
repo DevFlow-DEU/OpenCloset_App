@@ -25,5 +25,12 @@
         "EXPO_PUBLIC_WEB_URL": "https://opencloset.jihongeek.workers.dev"
       }
     }
+  },
+  "submit": {
+    "production": {
+      "ios": {
+        "ascAppId": "6851527677"
+      }
+    }
   }
 }
