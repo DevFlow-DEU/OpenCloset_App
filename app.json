@@ -13,7 +13,7 @@
         "dark": "./assets/ios-icon-dark.png",
         "tinted": "./assets/ios-icon-tinted.png"
       },
-      "supportsTablet": true
+      "supportsTablet": false
     },
     "android": {
       "package": "com.devflowdeu.opencloset",
