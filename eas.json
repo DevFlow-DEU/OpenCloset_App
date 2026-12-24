@@ -1,14 +1,28 @@
 {
   "build": {
     "preview": {
+      "environment": "preview",
       "distribution": "internal",
+      "env": {
+        "EXPO_PUBLIC_WEB_URL": "https://opencloset.jihongeek.workers.dev"
+      },
       "android": {
         "buildType": "apk"
       }
     },
     "ios-simulator": {
+      "environment": "preview",
+      "env": {
+        "EXPO_PUBLIC_WEB_URL": "https://opencloset.jihongeek.workers.dev"
+      },
       "ios": {
         "simulator": true
+      }
+    },
+    "production": {
+      "environment": "production",
+      "env": {
+        "EXPO_PUBLIC_WEB_URL": "https://opencloset.jihongeek.workers.dev"
       }
     }
   }
